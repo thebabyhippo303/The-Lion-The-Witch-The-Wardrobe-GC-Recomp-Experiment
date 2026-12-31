@@ -7,7 +7,7 @@
 > **Experiment notice — task and status**
 >
 > This repository is an **experiment**. It was built by an AI agent (DeepSeek V4.1 Flash) beginning at
-> **3:30 PM on 2026-12-31**. The task was: take the supplied GameCube disc of *The Chronicles of Narnia: The
+> **3:30 PM on 2026-12-31 Central Time**. The task was: take the supplied GameCube disc of *The Chronicles of Narnia: The
 > Lion, the Witch and the Wardrobe* (`GLVE4Q`), build a native static recompilation using only the TNRP stack
 > (Kami-No-Shinden host, Nimbus Lifter, Eye of Providence renderer, TNRP textbooks and repositories, plus
 > original code), get into real gameplay, and package a Linux `.run`.
