@@ -1,0 +1,26 @@
+{
+  "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+  "slug": "chronicles-of-narnia-glve4q",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.chroniclesofnarnia",
+  "games": [
+    {
+      "id": "GLVE4Q",
+      "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "console": "gc",
+      "main_dol_sha256": "6540fc5afcf754d93c9ae4892b1b705cf7478cdeae981ea9877646474186acd8",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
